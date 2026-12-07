@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 5 </title>
+
+    <style>
+        body{
+            background-color: #f5efc5;
+            color: #231714;
+            font-family: Arial, Helvetica, sans-serif;
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 0 25px;
+        }
+        .top{
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #cfc8bc;
+            padding-bottom: 15px;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+        h1{
+            color: #4a1417;
+            font-family: Georgia, Times, serif;
+            font-size: 52px;
+            font-weight: normal;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+        .summary{
+            background-color: transparent;
+            border-left: 2px solid #4a1417;
+            padding: 5px 0 5px 18px;
+            color: #4b2e27;
+            line-height: 1.8;
+            max-width: 600px;
+            margin-bottom: 45px;
+        }
+        h2{
+            color: #4a1417;
+            font-family: Georgia, Times, serif;
+            font-weight: normal;
+            font-size: 28px;
+        }
+        ul{
+            list-style: none;
+            padding: 0;
+        }
+        li{
+            display: flex;
+            align-items: center;
+            padding: 20px 5px;
+        }
+        .list{
+            color: #4b2e27;
+            font-family: Georgia, Times, serif;
+            font-size: 20;
+            margin-right: 25px;
+        }
+        a{
+            color:#4a1417;
+            text-decoration: none;
+        }
+        a:hover{
+            color:#4b2e27;
+            text-decoration: underline;
+        }
+        .footer{
+            margin-top: 45px;
+            padding-top: 15px;
+            border-top: 1px solid #cfc8bc;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+        #div{
+            border-bottom: 1px solid #cfc8bc;
+            padding-bottom: 15px;
+        }
+        .prototype{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            padding: 20px 5px;
+        }
+        .prototype img{
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            object-fit: contain;
+            display: block;
+        }
+        .prototype p{
+            color: #4b2e27;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .prototype-link{
+            display: inline-block;
+            margin: 10px 0 20px;
+            color: #4a1417;
+            text-decoration: underline;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 18px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class = "top">
+        <span>TOTALLY YOU</span>
+        <span>EXTRA CREDIT - 2026</span>
+    </div>
+    <div id = "div">
+    <h1>Totally You</h1>
+        
+        <div class="summary">
+            <p>The app allows users to create personalized outfits for any occasion using items they already own and based on their personal style. It also helps
+            them complete their looks by suggesting complementary pieces, recommends new items that match their preferences, and allows them to experiment with
+            current fashion trends using their existing wardrobe. To keep users informed, the app provides weekly personalized Trend Reports featuring updates on 
+            colors, patterns, silhouettes, and popular styles. It also includes a Trending section where users can explore general fashion trends in more detail, 
+            and Fashion Edit, which features fashion-related news, articles, and upcoming events.
+        </div>
+    </div>
+    <div id = "div">
+        <h2>Team Members</h2>
+         <ul>
+            <li>
+                <span class="list">Luisiana Matute - Project Manager and Programmer</span>
+            </li>
+            <li>
+                <span class="list">Maria Sanchez - Graphic designer and Programmer</span>
+            </li>
+            <li>
+                <span class="list">Annarella Moncada - Video editor and Graphic designer</span>
+            </li>
+        </ul>
+    </div>
+    <div id="div">
+        <h2>Prototype</h2>
+
+        <div class="prototype">
+            <div>
+                <img src="img/home.png" alt="Home">
+                <p> 01 - Home Section</p>
+            </div>
+            <div>
+                <img src="img/myCloset.png" alt="myCloset">
+                <p> 02 - My Closet</p>
+            </div>
+            <div>
+                <img src="img/OutfitBuilder.png" alt="OutfitBuilder">
+                <p> 03 - Outfit Builder </p>
+            </div>
+            <div>
+                <img src="img/trending.png" alt="Trending">
+                <p> 04 - Trending Section</p>
+            </div>
+        </div>
+    </div>
+    <div id="div">
+        <h2>You're invited to oexplore our app prototype! Click the link below to try out! </h2>
+        <p>
+            Click the link below to try it out!
+        </p>
+        <a class="prototype-link"
+            href="https://www.figma.com/proto/63IsR5I4cPfOyznFggqDC3/Totally-You-HIFI-Prototype?node-id=35-321&p=f&t=KXA3R24YnV3WMyOP-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1" 
+            target="_blank">
+            Explore Totally You Prototype
+        </a>
+    </div>
+
+    <div class="footer"> DIG 3811</div>
+</body>
+</html>
